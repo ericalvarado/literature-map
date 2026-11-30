@@ -424,7 +424,8 @@
       "wang_hci",
       "wang_cheatsheets",
       "mccloud",
-      "davis_comic_stories"
+      "davis_comic_stories",
+      "wang_diegetic"
     ],
     "empirical": [
       "wang2019",
@@ -1659,6 +1660,83 @@
       "venue": "arXiv (cs.HC)",
       "link": "https://arxiv.org/abs/2611.22885",
       "why": "Recent (Nov 2026 preprint). Perception experiments show whether individual marks are biased toward or away from the ensemble depends on attentional certainty; informs how viewers read single values in dense charts."
+    },
+    {
+      "id": "wang_diegetic",
+      "area": "Data Comics",
+      "kind": "recent",
+      "authors": "Zezhong Wang; Sheelagh Carpendale",
+      "year": 2026,
+      "title": "Diegetic Data Stories for Climate Communication",
+      "venue": "Zenodo (preprint)",
+      "link": "https://doi.org/10.5281/zenodo.23409253",
+      "why": "Recent (Nov 2026 preprint). Frames ‘diegetic data stories’ (data, visualizations, and scientific arguments told from inside a storyworld) and names seven dramatic-writing strategies from two climate data comics co-created with climate scientists. Related to your data comics work: a design vocabulary for plot- and character-driven data comics."
+    },
+    {
+      "id": "pandey_vlat_highlevel",
+      "area": "Visualization Literacy",
+      "kind": "recent",
+      "authors": "Tapendra Pandey; Aaryani Chowdary Ambati; Arran Zeyu Wang; Ghulam Jilani Quadri",
+      "year": 2026,
+      "title": "Do Visualization Literacy Assessment Tests Account for High-Level Visualization Comprehension?",
+      "venue": "arXiv (cs.HC)",
+      "link": "https://arxiv.org/abs/2611.35624",
+      "why": "Recent (Nov 2026 preprint). In an 80-participant study, Mini-VLAT scores did not predict high-level comprehension (alignment of uncued interpretations with designer intent); a caution for using VLAT-style tests as a literacy covariate in interpretation studies."
+    },
+    {
+      "id": "bazzurri_fabrikant_uncertainty",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Sergio Fernando Bazzurri; Sara Irina Fabrikant",
+      "year": 2026,
+      "title": "Uncertainty visualization and attitudes toward climate change affect trust in climate change maps",
+      "venue": "Cartography and Geographic Information Science",
+      "link": "https://doi.org/10.1080/15230406.2026.2757647",
+      "why": "Recent (Nov 2026). With 109 participants, maps that showed uncertainty earned more trust, while an emotional-narrative framing had no significant effect; prior attitudes shaped trust and perceived severity."
+    },
+    {
+      "id": "rossner_bayesian_vis",
+      "area": "Visualization Literacy",
+      "kind": "recent",
+      "authors": "Michael Rößner; Karin Binder; Theresa Büchter; Andreas Eichler; Nicole Steib",
+      "year": 2026,
+      "title": "Frequency effect and question format effect in Bayesian reasoning and their robustness across different visualizations",
+      "venue": "Judgment and Decision Making",
+      "link": "https://doi.org/10.1017/jdm.2026.10058",
+      "why": "Recent (Nov 2026). Tests whether the natural-frequency and question-format effects in Bayesian reasoning hold across different visualization types; evidence on how visual format shapes comprehension of probabilistic information."
+    },
+    {
+      "id": "chiappucci_narrative_schema",
+      "area": "Narrative Theory",
+      "kind": "recent",
+      "authors": "Nicolas Chiappucci",
+      "year": 2026,
+      "title": "Formalizing the Canonical Narrative Schema: A Semiotic Neuro-symbolic Approach to Narrative Analysis",
+      "venue": "Digital Age in Semiotics & Communication",
+      "link": "https://doi.org/10.33919/dasc.26.9.6",
+      "why": "Recent (Nov 2026). Formalizes Greimassian narrative semiotics (the canonical narrative schema) as logical structures combined with LLMs for computational narrative analysis; a semiotics-to-narratology bridge."
+    },
+    {
+      "id": "wang_graphic_novels",
+      "area": "Narrative Theory",
+      "kind": "recent",
+      "authors": "Yanan Wang",
+      "year": 2026,
+      "title": "The Role of Graphic Novels in American Literary Expression: Narrative Techniques and Their Associations with Reader and Literary Outcomes",
+      "venue": "Serials Review",
+      "link": "https://doi.org/10.1080/00987913.2026.2758281",
+      "why": "Recent (Nov 2026). Mixed-methods survey and interviews with literature professors (n=453) on how graphic-novel narrative techniques relate to reader outcomes; word–image narrative in comics form."
+    },
+    {
+      "id": "vargas_arpiagrama",
+      "area": "Accessibility",
+      "kind": "recent",
+      "authors": "Pablo Nunes Vargas; Daniela Gorski Trevisan",
+      "year": 2026,
+      "title": "Arpiagrama: Supporting Visually Impaired Users in Creating and Understanding UML Diagrams",
+      "venue": "Research Square (preprint)",
+      "link": "https://doi.org/10.21203/rs.3.rs-11322708/v1",
+      "why": "Recent (Nov 2026 preprint). Multimodal tactile, audio, and computer-vision tool that lets people with visual impairments build and read diagrams; a non-visual reading path for diagrammatic representation (mixed-methods study with 10 participants)."
     }
   ]
 }
