@@ -436,14 +436,16 @@
       "kong2019",
       "cohn_neural",
       "cohn_vns",
-      "pagkratidou_comics_meta"
+      "pagkratidou_comics_meta",
+      "rasmet_lab_safety_comic"
     ],
     "cognition": [
       "cohn_book",
       "cohn_vns",
       "cohn_neural",
       "cohn_arch",
-      "cohn_defense"
+      "cohn_defense",
+      "huang_pictorial_iconicity"
     ],
     "openQuestions": [
       {
@@ -1737,6 +1739,61 @@
       "venue": "Research Square (preprint)",
       "link": "https://doi.org/10.21203/rs.3.rs-11322708/v1",
       "why": "Recent (Nov 2026 preprint). Multimodal tactile, audio, and computer-vision tool that lets people with visual impairments build and read diagrams; a non-visual reading path for diagrammatic representation (mixed-methods study with 10 participants)."
+    },
+    {
+      "id": "rasmet_lab_safety_comic",
+      "area": "Data Comics",
+      "kind": "recent",
+      "authors": "Ruzaini Rafiuddin Rasmet; Nur Farha Shaafi; Mohammad Mubarrak Mohd Yusof; Ika Maryani",
+      "year": 2026,
+      "title": "Not just for fun: evaluating a comic approach to teaching lab safety in secondary schools",
+      "venue": "Journal of Graphic Novels and Comics",
+      "link": "https://doi.org/10.1080/21504857.2026.2767890",
+      "why": "Recent (Dec 2026). Pre/post control-group study (n=104) where adding a 15-page instructional comic to a text guidebook significantly raised students' understanding of lab safety; an instructional (not data) comic, but direct evidence on comics vs. text for comprehension and retention."
+    },
+    {
+      "id": "huang_pictorial_iconicity",
+      "area": "Semiotics",
+      "kind": "recent",
+      "authors": "Xingling Huang; Jingtao Deng; Ying Ma",
+      "year": 2026,
+      "title": "The impact of pictorial iconicity on narrative comprehension in children aged 3–6",
+      "venue": "BMC Psychology",
+      "link": "https://doi.org/10.1186/s40359-026-06037-5",
+      "why": "Recent (Dec 2026). 3×3 experiment (n=90) plus interviews showing that how iconic pictures are interacts with age in shaping comprehension of story content and narrative structure (picture-sequencing tasks); 'more iconic' is not simply better. Relevant to image style in sequential visual narratives."
+    },
+    {
+      "id": "files_practice_uncertainty",
+      "area": "Visualization Literacy",
+      "kind": "recent",
+      "authors": "Benjamin T. Files; Laura R. Marusich; Mark S. Dennison",
+      "year": 2026,
+      "title": "Practice improves performance with uncertainty visualization tasks",
+      "venue": "arXiv preprint arXiv:2612.00309",
+      "link": "https://arxiv.org/abs/2612.00309",
+      "why": "Recent (Nov 2026). Short paper reviewing evidence that purposeful practice substantially improves performance with uncertainty visualizations and can reorder which designs perform best; a caution for one-shot comprehension studies."
+    },
+    {
+      "id": "solen_museum_fingerprints",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Mara Solen; Paul H. Bucci; Tamara Munzner",
+      "year": 2026,
+      "title": "Deviations From the Norm: Provoking Epistemological Clashes through Alternatively-Designed Museum Visual Fingerprints",
+      "venue": "arXiv preprint arXiv:2612.00539 (EuroVis 2027 / CGF)",
+      "link": "https://arxiv.org/abs/2612.00539",
+      "why": "Recent (Nov 2026). Museum deployment of deliberately norm-breaking visualizations (playful encodings, humor, no single takeaway): visitors liked them while staff initially rejected them; visualization rhetoric and the institutional norms of scientific display."
+    },
+    {
+      "id": "waldert_climate_storytelling",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Peter Waldert; Matthias Berger; Elisabeth Kleint; Lukas Schaffer; David Kneidinger; Tobias Schreck",
+      "year": 2026,
+      "title": "Exploring Global Climate Projections in a Socioeconomic Context through Guided Storytelling and Population Exposure Analysis",
+      "venue": "arXiv preprint arXiv:2612.00522",
+      "link": "https://arxiv.org/abs/2612.00522",
+      "why": "Recent (Nov 2026). Visual analytics prototype that pairs free exploration with guided narratives for climate and population-exposure data; an applied example of author-driven vs. reader-driven narrative visualization for public science communication."
     }
   ]
 }
