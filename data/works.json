@@ -1794,6 +1794,50 @@
       "venue": "arXiv preprint arXiv:2612.00522",
       "link": "https://arxiv.org/abs/2612.00522",
       "why": "Recent (Nov 2026). Visual analytics prototype that pairs free exploration with guided narratives for climate and population-exposure data; an applied example of author-driven vs. reader-driven narrative visualization for public science communication."
+    },
+    {
+      "id": "montalva_vislit_item_difficulty",
+      "area": "Visualization Literacy",
+      "kind": "recent",
+      "authors": "Ignacio Montalvá; Jose M. Pavía; Virgilio Pérez",
+      "year": 2026,
+      "title": "What makes visualization literacy items difficult? A multi-instrument reanalysis",
+      "venue": "Journal of Management and Business Education 9",
+      "link": "https://doi.org/10.35564/jmbe.2026.0023",
+      "why": "Recent (Dec 2026). Explanatory item-response reanalysis of 230 items from five visualization-literacy and graph-comprehension instruments (426 adults): misleading design (CALVI) is the dominant source of item difficulty, while item length and response format mainly cost time; literacy scores partly reflect how test items are designed. A caution for comprehension and recall measures in data comics studies."
+    },
+    {
+      "id": "rey_multisensory_redundant",
+      "area": "Accessibility",
+      "kind": "recent",
+      "authors": "Alejandro Rey; Andrea Bellucci; Paloma Díaz; Ignacio Aedo",
+      "year": 2026,
+      "title": "The more the better? Multisensory redundant mappings to convey information in abstract visualizations",
+      "venue": "arXiv preprint arXiv:2612.10668",
+      "link": "https://arxiv.org/abs/2612.10668",
+      "why": "Recent (Dec 2026). Within-subjects VR study (n=52) redundantly encoding data as node size, pitch, and vibration: redundant multisensory mappings help when the visual channel is compromised, though user experience varied; evidence for non-visual and redundant encodings in accessible visualization."
+    },
+    {
+      "id": "durand_excess_visualization",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Rodolphe Durand; Alexandre Madelaine; Luc Paugam; Hervé Stolowy",
+      "year": 2026,
+      "title": "Excess visualization and expert raters' decisions: Evidence from the Dow Jones Sustainability World Index",
+      "venue": "Strategic Management Journal",
+      "link": "https://doi.org/10.1002/smj.70138",
+      "why": "Recent (Dec 2026). Firms that visualize their sustainability achievements more than industry peers are less likely to be included in the DJSI, which the authors attribute to reactance to suspected greenwashing and higher processing demands; visualization as impression management and rhetoric that can backfire with expert readers."
+    },
+    {
+      "id": "tulp_frameshift_design",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Jan Willem Tulp",
+      "year": 2026,
+      "title": "When best practice is not enough: Frameshift Design for transformative data visualization",
+      "venue": "Frontiers in Bioinformatics 6",
+      "link": "https://doi.org/10.3389/fbinf.2026.1992291",
+      "why": "Recent (Dec 2026). Perspective presenting a practitioner-derived framework (about 15 years of applied work) for moving beyond best-practice chart conventions toward novel, transformative visual forms; positioned as intermediate-level design knowledge, not yet empirically validated."
     }
   ]
 }
