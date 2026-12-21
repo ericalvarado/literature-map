@@ -1838,6 +1838,50 @@
       "venue": "Frontiers in Bioinformatics 6",
       "link": "https://doi.org/10.3389/fbinf.2026.1992291",
       "why": "Recent (Dec 2026). Perspective presenting a practitioner-derived framework (about 15 years of applied work) for moving beyond best-practice chart conventions toward novel, transformative visual forms; positioned as intermediate-level design knowledge, not yet empirically validated."
+    },
+    {
+      "id": "zhu_externalization_visual_thinking",
+      "area": "Visual Thinking",
+      "kind": "recent",
+      "authors": "Binfang Zhu; Søren Salomo",
+      "year": 2026,
+      "title": "Externalizing to think: Meta-analysis on externalization’s effect on distributed visual thinking and creative design outcomes",
+      "venue": "Design Science 12, e56",
+      "link": "https://doi.org/10.1017/dsj.2026.10092",
+      "why": "Recent (Dec 2026). Meta-analysis of 60 studies (32 publications) on whether external representations aid visual thinking in design: externalization has a medium-to-large positive effect as a storage aid, while its effect on re-interpretation depends on design knowledge; higher representational ambiguity boosts re-interpretation, fluency, and variety but reduces elaboration and aesthetics. Proposes a distributed visual thinking framework linking external representations, perception, and working memory."
+    },
+    {
+      "id": "khojah_directionality_datavis",
+      "area": "Visualization Literacy",
+      "kind": "recent",
+      "authors": "Heba Khojah; Andrew J. Stewart; Caroline Jay",
+      "year": 2026,
+      "title": "The User Experience of Directionality in Data Visualisation: A Qualitative Cross-Cultural Study with British and Saudi Participants",
+      "venue": "Zenodo preprint",
+      "link": "https://doi.org/10.5281/zenodo.25293097",
+      "why": "Recent (Dec 2026). Interview study with British English-speaking and Saudi Arabic-speaking participants comparing left-to-right and right-to-left chart layouts: directional misalignment between content language and layout was linked to directional confusion, interpretive errors, and visual discomfort; recommends keeping layout direction consistent with the content language. Evidence that reading conventions shape visualization interpretation, relevant to the map's cross-cultural reading gap."
+    },
+    {
+      "id": "alves_cartoon_pictorial_metaphor",
+      "area": "Semiotics",
+      "kind": "recent",
+      "authors": "Maria Eduarda de Oliveira Alves; Jan Edson Rodrigues Leite",
+      "year": 2026,
+      "title": "Pictorial Metaphor and Verbal Text in Political Cartoons: A Study of Gaze in the Comprehension Process",
+      "venue": "PsyArXiv preprint",
+      "link": "https://doi.org/10.31234/vmuw6",
+      "why": "Recent (Dec 2026). Webcam gaze study (44 students, 37 valid) showing political cartoons with and without their verbal text (title or speech balloon), framed by Kress & van Leeuwen's visual grammar and Forceville's pictorial metaphor theory: text was fixated later and by fewer readers and did not change gaze on the images, yet its presence tended to lower acceptance of metaphorical readings. Preliminary evidence on how text and image jointly shape interpretation in verbo-visual messages."
+    },
+    {
+      "id": "kuhnert_uncertainty_maps_decision",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Petra Kuhnert; Sarah Hartman; Sevvandi Kandanaarachchi; Brodie Oldfield; Lane Harrison; Carolyn Huston",
+      "year": 2026,
+      "title": "No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps",
+      "venue": "arXiv preprint arXiv:2612.23475",
+      "link": "https://arxiv.org/abs/2612.23475",
+      "why": "Recent (Dec 2026). Mixed-methods study with 39 professionals comparing conventional and uncertainty-aware (bivariate) maps of Great Barrier Reef sediment pollutants: only 54% found uncertainty information useful, and cognitive load, decision context, familiarity with statistics, and map variability shaped how uncertainty was interpreted. Shows uncertainty visualizations are not read uniformly, a comprehension and interpretation question adjacent to recent uncertainty-visualization entries on the map."
     }
   ]
 }
