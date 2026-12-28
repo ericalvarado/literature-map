@@ -425,7 +425,8 @@
       "wang_cheatsheets",
       "mccloud",
       "davis_comic_stories",
-      "wang_diegetic"
+      "wang_diegetic",
+      "cheng_expocomic"
     ],
     "empirical": [
       "wang2019",
@@ -437,7 +438,8 @@
       "cohn_neural",
       "cohn_vns",
       "pagkratidou_comics_meta",
-      "rasmet_lab_safety_comic"
+      "rasmet_lab_safety_comic",
+      "wang_multimodal_chains"
     ],
     "cognition": [
       "cohn_book",
@@ -1882,6 +1884,105 @@
       "venue": "arXiv preprint arXiv:2612.23475",
       "link": "https://arxiv.org/abs/2612.23475",
       "why": "Recent (Dec 2026). Mixed-methods study with 39 professionals comparing conventional and uncertainty-aware (bivariate) maps of Great Barrier Reef sediment pollutants: only 54% found uncertainty information useful, and cognitive load, decision context, familiarity with statistics, and map variability shaped how uncertainty was interpreted. Shows uncertainty visualizations are not read uniformly, a comprehension and interpretation question adjacent to recent uncertainty-visualization entries on the map."
+    },
+    {
+      "id": "wang_multimodal_chains",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Arran Zeyu Wang; Fuling Sun; Danielle Albers Szafir",
+      "year": 2026,
+      "title": "Multimodal Data Comprehension: Understanding How Visual-Textual Chains of Information Influence Data Interpretation",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2026)",
+      "link": "https://doi.org/10.1109/TVCG.2026.3767899",
+      "why": "Recent (Dec 2026, TVCG version; arXiv 2607.23489). Crowdsourced and think-aloud experiments presenting data as sequential visualization-first versus text-first chains, with participants describing the data iteratively: visualization-first led to exploratory, hypothesis-driven comprehension, while text-first produced confirmatory comprehension akin to framing, with the chart reinforcing what the text said. Direct evidence that the order of image and text in a sequence shapes interpretation, a core mechanism in data comics."
+    },
+    {
+      "id": "cheng_expocomic",
+      "area": "Data Comics",
+      "kind": "recent",
+      "authors": "Sizhe Cheng; Black Sun; Fengyan Lin; Zhilan Zhou; Yong Wang",
+      "year": 2026,
+      "title": "ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts",
+      "venue": "arXiv preprint arXiv:2612.40830",
+      "link": "https://arxiv.org/abs/2612.40830",
+      "why": "Recent (Dec 2026). Design space that separates what to explain from how to explain it, plus a multi-agent browser extension that turns expository texts (manuals, agreements) into explanatory comics linked back to source sentences; experts rated it higher on structural coherence and metaphor quality than direct generation, and a 16-person study found lower NASA-TLX workload on five of six subscales and higher quiz scores than a text-and-chat baseline. Evidence on generative AI comics for comprehension."
+    },
+    {
+      "id": "sultanum_dashboard_reading_order",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Nicole Sultanum; Vidya Setlur",
+      "year": 2026,
+      "title": "Not Always Top-Left: Untangling the Signals that Guide Dashboard Reading Order",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2026)",
+      "link": "https://doi.org/10.1109/TVCG.2026.3767770",
+      "why": "Recent (Dec 2026, TVCG version; arXiv 2608.06845). Mixed-methods study with 18 dashboard authors and 16 end users on the sequences in which people read dashboard components: layout, visual saliency, semantics, functional roles, interaction, and user context all shape reading order, with identifiable convergent and divergent patterns. A multi-panel reading-order account that parallels panel-sequencing questions in data comics."
+    },
+    {
+      "id": "saharan_representational_fidelity",
+      "area": "Visual Thinking",
+      "kind": "recent",
+      "authors": "Shehryar Saharan; Michele Oliver; Karen Gordon; Gaël McGill; Jodie Jenkinson",
+      "year": 2026,
+      "title": "Representational Fidelity in Didactic Visualization: Toward a Multidimensional Design Space",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2026)",
+      "link": "https://doi.org/10.1109/TVCG.2026.3767856",
+      "why": "Recent (Dec 2026, TVCG version; arXiv 2609.08037). Replaces the single abstract-to-realistic continuum with a five-dimension design space (morphological, dynamic, cueing, contextual, interactive fidelity) derived from 175 science and engineering teaching visuals and tested in a focus group and design case study. A vocabulary for how iconic or abstract explanatory pictures should be, relevant to visual thinking and comics drawing style."
+    },
+    {
+      "id": "long_visual_decoding_operators",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Sheng Long; Remco Chang; Eugene Wu; Alex Kale; Matthew Kay",
+      "year": 2026,
+      "title": "Visual Decoding Operators: Towards a Compositional Theory of Visualization Perception",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2026)",
+      "link": "https://doi.org/10.1109/TVCG.2026.3767717",
+      "why": "Recent (Dec 2026, TVCG version; arXiv 2604.02220). Models chart reading as sequences of reusable, chart-agnostic perceptual operations (fit with hierarchical Bayesian models on PDF and CDF charts) and, with a pre-registered plan, composes them to predict performance on a different scatterplot task without refitting. Moves beyond Cleveland-McGill channel rankings toward a predictive theory of graphical perception."
+    },
+    {
+      "id": "chen_causal_visualizations",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Muxing Chen; Paolo Ciuccarelli; Enrico Bertini",
+      "year": 2026,
+      "title": "A Descriptive Framework for Characterizing Causal Visualizations",
+      "venue": "arXiv preprint arXiv:2612.40059",
+      "link": "https://arxiv.org/abs/2612.40059",
+      "why": "Recent (Dec 2026). Qualitative content analysis of Twitter posts whose charts convey causality, yielding a framework of argumentation components and how graphical and textual chart elements carry each part of a causal argument; applied to classify real-world examples. Treats charts as arguments, extending visualization rhetoric work such as Hullman & Diakopoulos."
+    },
+    {
+      "id": "thinh_fyi_factcheck",
+      "area": "Data Visualization",
+      "kind": "recent",
+      "authors": "Nguyen-Truong Thinh; Yuxuan Du; Phongsakon Mark Konrad; Arpit Narechania",
+      "year": 2026,
+      "title": "Fact-Check Your Information (FYI): A Design Probe to Understand How People Actually Fact-Check Data-Driven Articles",
+      "venue": "IEEE Transactions on Visualization and Computer Graphics (IEEE VIS 2026)",
+      "link": "https://doi.org/10.1109/TVCG.2026.3767825",
+      "why": "Recent (Dec 2026, TVCG version; arXiv 2608.06804). Browser-extension design probe (N=22) on how readers verify data claims in data-driven articles: three workflow archetypes (AI-first, manual-first, parallel co-review) emerged, visualization was the main way readers audited AI conclusions, and trust in AI rose or fell with agreement across tools. Reader-side evidence on how data stories are checked and trusted."
+    },
+    {
+      "id": "wu_cognitive_accessibility_vis",
+      "area": "Accessibility",
+      "kind": "recent",
+      "authors": "Keke Wu; Jinjuan Heidi Feng; Jonathan Lazar",
+      "year": 2026,
+      "title": "What Cognitive Accessibility Reveals About Data Visualization",
+      "venue": "2026 IEEE Workshop on Accessible Data Visualization (AccessViz)",
+      "link": "https://doi.org/10.1109/AccessViz73246.2026.00004",
+      "why": "Recent (Dec 2026, IEEE proceedings; arXiv 2608.17039). Position paper using cognitive accessibility as a stress test for visualization theory, surfacing three assumptions: which forms of cognition visualization supports, how accessibility is defined and measured, and whose abilities are centered in design and evaluation. Broadens the map's accessibility thread beyond screen readers and tactile charts to cognition, relevant to who data comics actually help."
+    },
+    {
+      "id": "bielova_multimodal_pun",
+      "area": "Semiotics",
+      "kind": "recent",
+      "authors": "Maryna O. Bielova",
+      "year": 2026,
+      "title": "Visual vibes and verbal jibes: an operational typology of multimodal pun for research in static advertising",
+      "venue": "Multimodal Communication",
+      "link": "https://doi.org/10.1515/mc-2025-0059",
+      "why": "Recent (Dec 2026). Multimodal discourse analysis of verbo-visual puns in static advertising showing verbal and visual modes can take equal, superordinate, or subordinate roles, yielding a typology of symmetrical and asymmetrical puns. A framework for word-image modal hierarchy that applies to caption-panel relations in comics."
     }
   ]
 }
